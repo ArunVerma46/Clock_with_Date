@@ -2,7 +2,6 @@ import tkinter as tk
 import time
 import math
 
-# ------------------ Config ------------------
 WINDOW_W, WINDOW_H = 600, 600
 NEON_BG1 = "#061026"
 NEON_BG2 = "#08263a"
@@ -10,7 +9,6 @@ NEON_ACCENT = "#00e6ff"
 NEON_PINK = "#ff4dd2"
 CLOCK_RADIUS = 200
 CENTER = (WINDOW_W//2, WINDOW_H//2)
-# -------------------------------------------
 
 def hex_interp(c1, c2, t):
     """Linear interpolation between two hex colors"""
@@ -116,7 +114,7 @@ class NeonClock:
         self.draw_digital_time()
         self.draw_calendar()
 
-        self.root.after(1000//30, self.loop)  # ~30 FPS smooth animation
+        self.root.after(1000//30, self.loop)  
 
 # ------------------ Run App ------------------
 def main():
@@ -126,3 +124,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
